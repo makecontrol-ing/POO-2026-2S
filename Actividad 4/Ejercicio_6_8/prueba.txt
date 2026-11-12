@@ -1,0 +1,8 @@
+Universidad Nacional de Colombia - Sede Medellín
+Programación Orientada a Objetos 2026-2S
+
+Este es el archivo prueba.txt del ejercicio 6.8.
+El programa lo lee línea a línea con un flujo de bytes:
+FileInputStream -> InputStreamReader -> BufferedReader.
+Cada línea se obtiene con el método readLine()
+y al terminar el flujo se cierra con close().
