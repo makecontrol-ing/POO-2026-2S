@@ -1,0 +1,39 @@
+NÓMINA DE EMPLEADOS
+
+Empleado 1
+  Nombre: Ana María
+  Apellidos: Restrepo
+  Cargo: Directivo
+  Género: Femenino
+  Salario por día: $150.000
+  Días trabajados: 30
+  Otros ingresos: $300.000
+  Pagos por salud: $180.000
+  Aporte pensiones: $180.000
+  Salario mensual: $4.440.000
+
+Empleado 2
+  Nombre: Juan
+  Apellidos: Pérez Londoño
+  Cargo: Operativo
+  Género: Masculino
+  Salario por día: $60.000
+  Días trabajados: 26
+  Otros ingresos: $0
+  Pagos por salud: $62.400
+  Aporte pensiones: $62.400
+  Salario mensual: $1.435.200
+
+Empleado 3
+  Nombre: Sofía
+  Apellidos: López Arango
+  Cargo: Estratégico
+  Género: Femenino
+  Salario por día: $95.000
+  Días trabajados: 30
+  Otros ingresos: $150.000
+  Pagos por salud: $114.000
+  Aporte pensiones: $114.000
+  Salario mensual: $2.772.000
+
+Total nómina de la empresa: $8.647.200

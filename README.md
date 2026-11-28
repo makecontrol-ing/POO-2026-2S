@@ -8,6 +8,7 @@ Repositorio para la entrega de actividades de Programación Orientada a Objetos,
 - **Actividad:** Actividad 2: segunda entrega
 - **Actividad:** Actividad 3: tercera entrega
 - **Actividad:** Actividad 4: cuarta entrega
+- **Actividad:** Actividad 5: quinta entrega
 - **Estudiante:** Andrés David Galeano Quintero
 - **Docente:** Walter Hugo Arboleda Mazo
 
